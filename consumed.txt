@@ -1,0 +1,9 @@
+2025-12-03|Breakfast|milk|50.0|55.0
+2025-12-03|Breakfast|oats|50.0|194.5
+2025-12-03|Breakfast|egg|20.0|15.0
+2025-12-03|Lunch|brownrice|100.0|111.0
+2025-12-03|Lunch|chickenbreast|100.0|165.0
+2025-12-03|Dinner|cucumber|20.0|3.2
+2025-12-03|Dinner|carrot|20.0|8.200000000000001
+2025-12-03|Dinner|apple|20.0|10.4
+2025-12-04|Breakfast|oats|50.0|194.5

@@ -1,0 +1,15 @@
+apple,52.0,fruit
+ragi,70.0,carbs
+egg,75.0,protein
+chicken breast,165.0,protein
+fish,120.0,protein
+oats,389.0,carbs
+brownrice,111.0,carbs
+sweet potato,86.0,carbs
+cucumber,16.0,vegetable
+tomato,18.0,vegetable
+carrot,41.0,vegetable
+brocoli,34.0,vegetable
+beetroot,43.0,vegetable
+beef,69.0,protein
+milk,45.0,dairy

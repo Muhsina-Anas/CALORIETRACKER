@@ -1,0 +1,5 @@
+oats,50.0,194.5,Breakfast
+chicken breast,100.0,165.0,Breakfast
+brownrice,50.0,55.5,Breakfast
+oats,50.0,194.5,Breakfast
+chicken breast,100.0,165.0,Breakfast
